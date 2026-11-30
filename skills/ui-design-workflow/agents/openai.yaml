@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI设计工作流"
+  short_description: "用中文从核心页面提取规范、扩展 Figma 页面并按团队准则检查 Unity 交付"
+  default_prompt: "请使用 $ui-design-workflow，根据当前项目需求和已确认核心页面推进设计，并遵守团队的 Unity 交付准则。"

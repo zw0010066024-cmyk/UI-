@@ -1,6 +1,6 @@
-# UI 设计工作台
+# UI设计工作流
 
-用一个私有资料库管理需求、核心页面、设计规范、页面扩展与 Unity 交付。
+本仓库保存「UI设计工作流」Skill 源码，以及项目需求、设计规范、页面扩展与 Unity 交付的资料模板。
 
 > 资料库用于保存设计上下文和交付依据；Figma 保存可编辑设计稿。每个真实项目独立维护 design.md，参考案例只提供方法与结构。
 
@@ -8,12 +8,35 @@
 
 | 我要做什么 | 入口 |
 | --- | --- |
+| 查看 Skill 源码 | [UI设计工作流](skills/ui-design-workflow/SKILL.md) |
 | 了解流程与分工 | [工作流与分工](guidelines/workflow-and-roles.md) |
 | 查看 Unity 交付准则 | [Figma → Unity 准则](guidelines/unity-figma-spec.md) |
 | 开始一个新项目 | [项目初始化说明](projects/README.md) |
 | 查看项目模板 | [项目总览模板](templates/project-template/project-overview.md) |
 | 让 Gemini 协助整理项目 | [中文提示词](prompts/gemini-project-setup.md) |
 | 查看参考材料的使用边界 | [参考说明](examples/README.md) |
+
+## 安装并调用 Skill
+
+本仓库现在包含可安装的 [UI设计工作流 Skill](skills/ui-design-workflow/SKILL.md)。项目资料目录用于保存上下文；安装后的 Skill 负责指导 AI 按流程执行任务。
+
+安装到 Codex（私有仓库需要终端已有访问权限）：
+
+```bash
+npx --yes skills@latest add zw0010066024-cmyk/UI- --skill ui-design-workflow --global --agent codex --yes
+```
+
+也可以在已下载的仓库根目录从本地源码安装：
+
+```bash
+npx --yes skills@latest add ./skills/ui-design-workflow --global --agent codex --yes
+```
+
+安装后，用中文发出任务，例如：
+
+> 使用 $ui-design-workflow，读取这个项目的需求和核心页面，先整理页面清单；风格确认后提取设计规范，再扩展剩余页面。
+
+技能包内包含完整流程、项目上下文规则、团队 Unity 准则及五份项目模板，可在已提供材料和可用工具的范围内独立使用。Figma 或 GitHub 的读写仍取决于实际连接权限。
 
 ## 工作流程
 
